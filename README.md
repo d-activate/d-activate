@@ -1,66 +1,65 @@
-# 👋 Hey, I’m Dan (@d-activate)
 
-**Founder. Builder. Revenue Operator.**
+# Hey, I'm Dan (@d-activate)
 
-I design and build software that eliminates operational drag and helps small businesses scale intelligently.
+**Sales. Technology. Art.**
 
----
+Sales leader, business development professional and hands-on builder based in Green Bay, Wisconsin. I've been in sales since 2006 and enjoy combining technology, creativity and data to solve business problems, generate revenue and improve operational efficiency.
 
-## 🚀 What I Do
+[Portfolio](https://danmunson.me) · [LinkedIn](https://linkedin.com/in/danmunson1)
 
-- Founder & CEO of **Mektra LLC** — lean, founder-led software studio  
-- Build AI-driven web applications end to end (architecture → code → deploy)  
-- 20+ years in sales leadership, CRM optimization, and revenue systems  
-- Design outbound systems and automation workflows  
-- Replace manual processes with scalable software  
+## Sales & Revenue
 
----
+- **Realtor.com:** $1M+ in total contract value and $430K in FY25 net revenue.
+- **PHX Lending:** Built a mortgage brokerage to $8M in peak monthly loan volume, 10 employees and 40+ referral partners.
+- **Rocket Mortgage:** Led a top-three sales team as Sales Director.
+- **Highly Finite:** Led B2B sales, outbound prospecting and go-to-market strategy.
 
-## 🛠 Current Projects
+## Selected Projects
 
-- **Studio 1003**  
-  Mortgage SaaS platform reducing loan origination overhead  
+Independently designed, developed and deployed.
 
-- **Vet Uplift**  
-  Structured public directory helping veterans find trusted resources  
+| Project | Description |
+| --- | --- |
+| [Vet Uplift](https://vetuplift.com) | Nationwide veteran resource directory with automated discovery, verification and publishing. |
+| [Studio 1003](https://1003.io) | Mortgage technology, workflow automation and industry-specific tools. |
+| [Mortgage Today](https://mortgage-today.com) | Mortgage-focused digital platform. |
+| [Lead Generation Automation](https://github.com/d-activate/linkedin-to-google-sheets-scraper) | Python-based prospecting tool that generated thousands of leads within days for a Highly Finite project. |
 
-- **Mektra CRM**  
-  Streamlined CRM platform for small and midsize businesses  
+### Organic Growth
 
----
+Built Vet Uplift from scratch without paid advertising or backlink-building campaigns.
 
-## 🧠 Core Philosophy
+- 879,000 Google Search impressions
+- 7,480 organic search clicks
+- Less than one year of organic growth
 
-Clean architecture  
-Deterministic systems  
-Measured performance  
-No agency layers  
+Source: Google Search Console, December 2026.
 
----
+## What I Do
 
-## 🌱 Currently Deepening
+- **Sales:** Business development, consultative selling, sales leadership and relationship management.
+- **Marketing:** SEO, email marketing, content strategy, analytics and conversion optimization.
+- **GTM Engineering:** Lead generation, CRM optimization, AI agents and workflow automation.
+- **Software Development:** Full-stack applications, APIs, databases and product development.
+- **Apple Development:** iOS application development and publishing capabilities.
 
-- Advanced full-stack engineering  
-- AI-assisted development workflows  
-- Scalable domain-driven architecture  
-- SaaS product strategy  
+## Technology
 
----
+TypeScript · JavaScript · Python · SQL · Next.js · Astro · React · Supabase · PostgreSQL · Git · REST APIs · AI Automation
 
-## 🤝 Open To
+## Philosophy
 
-- Strategic freelance builds  
-- Founder-led software collaborations  
-- Select remote W2 opportunities  
+Understand the problem.  
+Build what matters.  
+Measure the results.  
+Keep improving.
 
----
+## Outside of Work
 
-## 🎧 Outside of Tech
+Music, photography and chess. I enjoy writing, recording and mastering music.
 
-I write, record, and master music.
+## Connect
 
----
-
-## 📫 Connect
-
-- LinkedIn: https://linkedin.com/in/danmunson1
+- Portfolio: [danmunson.me](https://danmunson.me)
+- LinkedIn: [danmunson1](https://linkedin.com/in/danmunson1)
+- Email: [dan@danmunson.me](mailto:dan@danmunson.me)
